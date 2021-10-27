@@ -1,1 +1,1 @@
-Welcome to the Picocrypt wiki!
+Welcome! This wiki aims to answer common questions and guide new users through the basics of using Picocrypt.
