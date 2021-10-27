@@ -1,1 +1,1 @@
-Copyright &copy; Evan Su
+The Picocrypt Project - Copyright &copy; Evan Su
